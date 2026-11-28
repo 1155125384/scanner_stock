@@ -1,6 +1,6 @@
 Ticker,final_score,rating,price,analyst_weighted_score,analyst_number,analyst_strong_buy,analyst_buy,analyst_hold,analyst_sell,analyst_under_perform,technical_score,vs50MA%,vs200MA%,RSI,VolSurge,1D%,1W%,1M%,AnnVol%,MaxDD%,RelStrength_AvgBench,RelStrength_vs_SPY,RelStrength_vs_DJI,RelStrength_vs_SPX,RelStrength_vs_IXIC,Flags
-META,72.02,Hold,629.49,84.03,62,45,10,6,1,0,54,4.9,0.1,70.8,1.09,3.9,5.4,0.0,38.3,-34.7,3.8,4.0,2.2,4.0,4.9,"Overbought(RSI), MACD+, BeatingAvgBench, BeatingAllBench"
 V,72.02,Hold,431.36,81.37,41,28,9,3,0,1,58,4.2,3.7,83.5,0.95,1.5,7.2,5.3,20.6,-21.3,5.5,5.7,3.9,5.8,6.6,"Overbought(RSI), MACD+, BeatingAvgBench, BeatingAllBench"
+META,72.02,Hold,629.49,84.03,62,45,10,6,1,0,54,4.9,0.1,70.8,1.09,3.9,5.4,0.0,38.3,-34.7,3.8,4.0,2.2,4.0,4.9,"Overbought(RSI), MACD+, BeatingAvgBench, BeatingAllBench"
 MA,71.66,Hold,668.45,80.77,42,28,9,4,0,1,58,4.0,4.2,78.9,1.0,1.4,6.3,5.1,20.4,-22.5,4.7,4.9,3.1,5.0,5.8,"Uptrend, Overbought(RSI), MACD+, BeatingAvgBench, BeatingAllBench"
 AMZN,70.47,Hold,254.78,86.11,62,45,14,3,0,0,47,-0.2,-0.9,51.7,0.81,3.9,-1.0,3.5,33.1,-31.7,-2.6,-2.4,-4.2,-2.4,-1.5,"Downtrend, MACD+"
 AZO,69.78,Hold,3404.54,76.97,28,18,5,5,0,0,59,2.7,5.1,65.8,1.37,-0.0,4.0,9.2,25.0,-36.9,2.3,2.6,0.7,2.6,3.5,"Uptrend, MACD+, BeatingAvgBench, BeatingAllBench"
@@ -37,7 +37,6 @@ OVV,62.23,Hold,61.64,76.39,26,16,6,4,0,0,41,0.3,-6.3,62.5,0.83,0.6,0.1,-12.8,37.
 UNH,61.81,Hold,352.15,76.35,27,16,7,4,0,0,40,1.2,-10.3,67.2,0.63,1.6,5.6,-13.1,36.9,-62.4,4.0,4.2,2.4,4.3,5.1,"MACD+, BeatingAvgBench, BeatingAllBench"
 BKR,61.43,Hold,47.18,75.71,25,16,4,5,0,0,40,1.6,-7.3,70.8,0.54,1.5,1.7,-13.9,31.5,-35.7,0.0,0.3,-1.6,0.3,1.2,"Overbought(RSI), MACD+, BeatingAvgBench"
 SRE,61.4,Hold,78.86,75.0,21,14,3,4,0,0,41,1.2,-2.9,47.4,0.66,-0.5,3.1,-8.5,25.1,-34.1,1.5,1.7,-0.1,1.7,2.6,BeatingAvgBench
-VST,61.2,Hold,122.37,80.0,25,19,4,2,0,0,33,-0.4,-8.3,59.3,0.51,1.1,-1.5,-13.7,56.6,-52.4,-3.2,-2.9,-4.8,-2.9,-2.0,"Downtrend, MACD+"
 AAPL,60.89,Hold,357.99,66.82,45,20,6,13,3,3,52,2.0,2.9,58.9,0.8,0.9,2.5,2.3,26.7,-33.3,0.9,1.1,-0.7,1.2,2.0,"Uptrend, MACD+, BeatingAvgBench"
 KGS,60.2,Hold,42.14,75.0,15,10,5,0,0,0,38,1.5,-4.7,72.5,0.62,2.6,-1.2,-12.9,40.8,-49.9,-2.8,-2.6,-4.4,-2.6,-1.7,"Overbought(RSI), MACD+"
 NVDA,59.26,Neutral,149.35,78.77,63,39,10,12,2,0,30,-0.7,-19.3,42.3,0.72,1.3,1.5,-30.1,49.7,-48.0,-0.2,0.1,-1.8,0.1,1.0,Downtrend
