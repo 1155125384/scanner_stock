@@ -1,6 +1,6 @@
 Ticker,final_score,rating,price,analyst_weighted_score,analyst_number,analyst_strong_buy,analyst_buy,analyst_hold,analyst_sell,analyst_under_perform,technical_score,vs50MA%,vs200MA%,RSI,VolSurge,1D%,1W%,1M%,AnnVol%,MaxDD%,RelStrength_AvgBench,RelStrength_vs_SPY,RelStrength_vs_DJI,RelStrength_vs_SPX,RelStrength_vs_IXIC,Flags
-META,72.02,Hold,629.49,84.03,62,45,10,6,1,0,54,4.9,0.1,70.8,1.09,3.9,5.4,0.0,38.3,-34.7,3.8,4.0,2.2,4.0,4.9,"Overbought(RSI), MACD+, BeatingAvgBench, BeatingAllBench"
 V,72.02,Hold,431.36,81.37,41,28,9,3,0,1,58,4.2,3.7,83.5,0.95,1.5,7.2,5.3,20.6,-21.3,5.5,5.7,3.9,5.8,6.6,"Overbought(RSI), MACD+, BeatingAvgBench, BeatingAllBench"
+META,72.02,Hold,629.49,84.03,62,45,10,6,1,0,54,4.9,0.1,70.8,1.09,3.9,5.4,0.0,38.3,-34.7,3.8,4.0,2.2,4.0,4.9,"Overbought(RSI), MACD+, BeatingAvgBench, BeatingAllBench"
 AMZN,70.47,Hold,254.78,86.11,62,45,14,3,0,0,47,-0.2,-0.9,51.7,0.81,3.9,-1.0,3.5,33.1,-31.7,-2.6,-2.4,-4.2,-2.4,-1.5,"Downtrend, MACD+"
 AZO,69.78,Hold,3404.54,76.97,28,18,5,5,0,0,59,2.7,5.1,65.8,1.37,-0.0,4.0,9.2,25.0,-36.9,2.3,2.6,0.7,2.6,3.5,"Uptrend, MACD+, BeatingAvgBench, BeatingAllBench"
 PANW,68.15,Hold,361.65,78.91,54,33,10,10,1,0,52,4.6,3.8,54.2,0.96,3.5,0.8,-3.8,42.8,-37.2,-0.8,-0.6,-2.4,-0.6,0.3,MACD+
@@ -19,7 +19,6 @@ CVX,65.4,Hold,213.37,75.0,26,15,6,5,0,0,51,1.9,-2.8,62.4,0.86,0.9,3.4,-7.2,22.8,
 CVS,64.97,Hold,83.02,78.29,28,18,7,3,0,0,45,1.6,-5.0,60.9,0.81,1.2,3.9,-7.6,34.9,-46.9,2.2,2.4,0.6,2.5,3.3,"MACD+, BeatingAvgBench, BeatingAllBench"
 ADSK,64.81,Hold,251.04,79.35,36,24,6,6,0,0,43,-0.3,-1.2,42.8,1.06,-0.2,2.6,3.8,33.2,-43.4,0.9,1.2,-0.7,1.2,2.1,"Downtrend, BeatingAvgBench"
 COHR,64.62,Hold,219.18,77.03,27,18,4,5,0,0,46,7.0,2.3,64.7,0.92,14.1,2.2,-9.0,76.2,-61.4,0.6,0.8,-1.0,0.8,1.7,"MACD+, BeatingAvgBench"
-CRM,63.81,Hold,198.13,77.69,55,33,7,14,0,1,43,4.2,-9.7,70.8,0.7,-0.4,8.2,-14.3,39.0,-59.8,6.5,6.8,4.9,6.8,7.7,"Overbought(RSI), MACD+, BeatingAvgBench, BeatingAllBench"
 LLY,63.37,Hold,1393.79,75.61,31,20,5,4,1,1,45,0.8,1.9,40.6,0.92,-0.4,3.0,2.0,35.4,-35.2,1.4,1.6,-0.2,1.7,2.5,"Uptrend, BeatingAvgBench"
 DDOG,63.28,Hold,164.99,83.47,49,35,11,2,1,0,33,-0.0,-21.4,43.9,0.73,5.5,-0.9,-37.1,52.7,-49.5,-2.6,-2.3,-4.2,-2.3,-1.4,"Downtrend, MACD+"
 ANET,62.73,Hold,174.91,81.88,30,21,9,0,0,0,34,-1.4,-3.0,60.8,0.68,8.8,-8.2,-5.5,51.3,-51.1,-9.9,-9.7,-11.5,-9.6,-8.8,"Downtrend, MACD+"
