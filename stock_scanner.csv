@@ -1,5 +1,4 @@
 Ticker,final_score,rating,price,analyst_weighted_score,analyst_number,analyst_strong_buy,analyst_buy,analyst_hold,analyst_sell,analyst_under_perform,technical_score,vs50MA%,vs200MA%,RSI,VolSurge,1D%,1W%,1M%,AnnVol%,MaxDD%,RelStrength_AvgBench,RelStrength_vs_SPY,RelStrength_vs_DJI,RelStrength_vs_SPX,RelStrength_vs_IXIC,Flags
-AVGO,71.0,Hold,401.07,85.66,51,39,9,3,0,0,49,4.8,17.0,92.1,0.57,1.3,4.1,33.1,49.4,-43.4,0.9,1.1,0.9,0.8,0.8,"Uptrend, Overbought(RSI), MACD+, BeatingAvgBench, BeatingAllBench"
 META,70.35,Hold,735.82,84.59,63,46,11,5,1,0,49,3.7,13.2,56.7,0.53,0.8,4.5,24.7,38.6,-34.7,1.3,1.5,1.3,1.2,1.3,"Uptrend, BeatingAvgBench, BeatingAllBench"
 AMZN,70.18,Hold,273.34,86.3,63,46,14,3,0,0,46,3.7,5.7,66.7,0.54,0.5,5.3,8.3,33.4,-31.7,2.1,2.3,2.1,2.0,2.1,"Uptrend, BeatingAvgBench, BeatingAllBench"
 V,70.06,Hold,446.7,80.77,42,28,9,4,0,1,54,3.8,4.8,76.1,0.6,1.2,5.4,7.2,20.8,-21.3,2.2,2.4,2.2,2.1,2.2,"Uptrend, Overbought(RSI), MACD+, BeatingAvgBench, BeatingAllBench"
