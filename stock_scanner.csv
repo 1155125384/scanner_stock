@@ -1,15 +1,15 @@
 Ticker,final_score,rating,price,analyst_weighted_score,analyst_number,analyst_strong_buy,analyst_buy,analyst_hold,analyst_sell,analyst_under_perform,technical_score,vs50MA%,vs200MA%,RSI,VolSurge,1D%,1W%,1M%,AnnVol%,MaxDD%,RelStrength_AvgBench,RelStrength_vs_SPY,RelStrength_vs_DJI,RelStrength_vs_SPX,RelStrength_vs_IXIC,Flags
-AMZN,74.18,Hold,273.98,86.3,63,46,14,3,0,0,56,2.7,5.8,65.9,1.53,-0.3,3.3,12.2,33.3,-31.7,1.8,1.6,1.6,1.6,2.2,"Uptrend, VolumeSurge, BeatingAvgBench, BeatingAllBench"
-GOOGL,71.29,Hold,290.11,84.15,61,43,11,7,0,0,52,1.9,2.8,57.1,1.35,0.5,2.6,6.3,32.1,-35.6,1.0,0.9,0.9,0.9,1.5,"Uptrend, BeatingAvgBench, BeatingAllBench"
-META,70.35,Hold,729.09,84.59,63,46,11,5,1,0,49,1.5,11.5,48.3,0.8,0.0,2.1,19.6,38.6,-34.7,0.6,0.5,0.4,0.5,1.1,"Uptrend, BeatingAvgBench, BeatingAllBench"
-GOOG,69.41,Hold,285.76,83.68,62,43,11,8,0,0,48,1.8,2.5,55.7,0.95,0.4,2.6,5.5,31.6,-35.8,1.0,0.9,0.9,0.9,1.5,"Uptrend, BeatingAvgBench, BeatingAllBench"
-DLR,68.35,Hold,175.68,81.25,34,24,7,3,0,0,49,1.9,3.3,78.2,0.75,0.5,1.4,5.5,30.0,-32.8,-0.1,-0.2,-0.2,-0.2,0.4,"Uptrend, Overbought(RSI), MACD+"
-MSFT,67.57,Hold,463.67,85.29,58,41,14,3,0,0,41,2.4,-1.4,76.9,0.69,-0.3,2.4,-5.3,27.1,-35.6,0.8,0.7,0.7,0.7,1.3,"Overbought(RSI), BeatingAvgBench, BeatingAllBench"
+AMZN,70.18,Hold,273.98,86.3,63,46,14,3,0,0,46,2.7,5.8,65.9,0.52,-0.3,3.3,12.2,33.3,-31.7,1.8,1.6,1.6,1.6,2.2,"Uptrend, BeatingAvgBench, BeatingAllBench"
+META,69.55,Hold,729.09,84.59,63,46,11,5,1,0,47,1.5,11.5,48.3,0.63,0.0,2.1,19.6,38.6,-34.7,0.6,0.5,0.4,0.5,1.1,"Uptrend, BeatingAvgBench, BeatingAllBench"
+GOOG,68.21,Hold,285.76,83.68,62,43,11,8,0,0,45,1.8,2.5,55.7,0.66,0.4,2.6,5.5,31.6,-35.8,1.0,0.9,0.9,0.9,1.5,"Uptrend, BeatingAvgBench, BeatingAllBench"
+GOOGL,68.09,Hold,290.11,84.15,61,43,11,7,0,0,44,1.9,2.8,57.1,0.57,0.5,2.6,6.3,32.1,-35.6,1.0,0.9,0.9,0.9,1.5,"Uptrend, BeatingAvgBench, BeatingAllBench"
 AMD,67.26,Hold,484.4,84.77,54,42,5,7,0,0,41,-0.1,5.8,59.9,0.61,2.1,-5.4,19.1,61.2,-65.5,-6.9,-7.0,-7.1,-7.0,-6.4,MACD+
-NVDA,67.0,Hold,141.87,79.0,65,40,11,12,2,0,49,3.5,0.2,71.9,1.32,1.5,1.3,-5.0,50.4,-51.0,-0.3,-0.4,-0.4,-0.4,0.2,"Overbought(RSI), MACD+"
+DLR,67.15,Hold,175.68,81.25,34,24,7,3,0,0,46,1.9,3.3,78.2,0.44,0.5,1.4,5.5,30.0,-32.8,-0.1,-0.2,-0.2,-0.2,0.4,"Uptrend, Overbought(RSI), MACD+"
+MSFT,66.77,Hold,463.67,85.29,58,41,14,3,0,0,39,2.4,-1.4,76.9,0.42,-0.3,2.4,-5.3,27.1,-35.6,0.8,0.7,0.7,0.7,1.3,"Overbought(RSI), BeatingAvgBench, BeatingAllBench"
 MRVL,64.53,Hold,162.04,82.21,42,30,7,5,0,0,38,-2.1,7.3,55.6,0.44,1.6,-6.5,23.8,69.5,-63.7,-8.0,-8.2,-8.2,-8.2,-7.6,MACD+
+NVDA,63.8,Hold,141.87,79.0,65,40,11,12,2,0,41,3.5,0.2,71.9,0.55,1.5,1.3,-5.0,50.4,-51.0,-0.3,-0.4,-0.4,-0.4,0.2,"Overbought(RSI), MACD+"
 LLY,62.91,Hold,1346.04,76.19,32,21,5,4,1,1,43,1.5,-2.3,71.7,0.43,-0.1,2.4,-3.3,35.4,-35.2,0.9,0.7,0.7,0.7,1.3,"Overbought(RSI), MACD+, BeatingAvgBench, BeatingAllBench"
 CVS,62.57,Hold,79.97,78.29,28,18,7,3,0,0,39,1.6,-2.2,60.1,0.59,-0.4,1.9,-1.3,34.7,-45.3,0.4,0.3,0.3,0.3,0.9,"BeatingAvgBench, BeatingAllBench"
-UBER,62.32,Hold,60.87,77.87,51,31,10,8,2,0,39,1.2,-4.2,40.2,0.88,-0.0,1.6,-8.3,37.3,-44.2,0.1,-0.0,-0.1,-0.0,0.6,BeatingAvgBench
+UBER,61.52,Hold,60.87,77.87,51,31,10,8,2,0,37,1.2,-4.2,40.2,0.72,-0.0,1.6,-8.3,37.3,-44.2,0.1,-0.0,-0.1,-0.0,0.6,BeatingAvgBench
 CDNS,60.83,Hold,278.44,80.71,25,19,5,1,0,0,31,-7.4,-8.1,60.3,0.84,0.6,-14.2,-5.5,37.6,-34.2,-15.7,-15.8,-15.9,-15.8,-15.2,"Downtrend, MACD+"
 AAPL,56.68,Neutral,343.77,67.13,44,20,6,12,3,3,41,1.6,-0.5,63.1,0.55,-0.0,2.0,-3.3,26.7,-33.3,0.5,0.3,0.3,0.3,0.9,"BeatingAvgBench, BeatingAllBench"
